@@ -1,4 +1,4 @@
-### Gestion des Disponibilités (Admins - Restaurant)
+## Gestion des Disponibilités (Admins - Restaurant)
 * POST /disponibilites
 * GET /disponibilites 
 * GET /disponibilites/:id
