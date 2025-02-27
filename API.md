@@ -19,7 +19,7 @@
 * PUT /tables/:id
 * DELETE /tables/:id
 
-## Gestion des utilisateurs (Admins et Clients)
+## [Gestion des utilisateurs (Admins et Clients)](https://github.com/Seat-Ease/BackendAPI/wiki/API:-Gestion-des-utilisateurs-(Admins-et-Clients))
 ### Clients (Avec compte)
 * POST /clients
 * GET /clients/:id
