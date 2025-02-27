@@ -1,10 +1,10 @@
-## Gestion des disponibilités (Admins - Restaurant)
+## [Gestion des disponibilités (Admins - Restaurant)](https://github.com/Seat-Ease/BackendAPI/wiki/API-:-Gestion-des-disponibilités-(Admins-%E2%80%90-Restaurant))
 * POST /disponibilites
 * GET /disponibilites 
 * GET /disponibilites/:id
 * PUT /disponibilites/:id
 
-## Gestion des réservations (Clients - Avec ou sans compte)
+## [Gestion des reservations (Clients - Avec ou sans compte)](https://github.com/Seat-Ease/BackendAPI/wiki/API:-Gestion-des-réservations-(Clients-%E2%80%90-Avec-ou-sans-compte))
 * POST /reservations
 * POST /reservations/guest
 * GET /reservations
@@ -12,7 +12,7 @@
 * PUT /reservations/:id
 * DELETE /reservations/:id 
 
-## Gestion des tables (Admins - Restaurant)
+## [Gestion des tables (Admins - Restaurant)](https://github.com/Seat-Ease/BackendAPI/wiki/API:-Gestion-des-tables-(Admins-%E2%80%90-Restaurant))
 * POST /tables
 * GET /tables
 * GET /tables/:id 
