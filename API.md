@@ -1,10 +1,10 @@
-## Gestion des Disponibilités (Admins - Restaurant)
+## Gestion des disponibilités (Admins - Restaurant)
 * POST /disponibilites
 * GET /disponibilites 
 * GET /disponibilites/:id
 * PUT /disponibilites/:id
 
-## Gestion des Réservations (Clients - Avec ou sans compte)
+## Gestion des réservations (Clients - Avec ou sans compte)
 * POST /reservations
 * POST /reservations/guest
 * GET /reservations
@@ -12,14 +12,14 @@
 * PUT /reservations/:id
 * DELETE /reservations/:id 
 
-## Gestion des Tables (Admins - Restaurant)
+## Gestion des tables (Admins - Restaurant)
 * POST /tables
 * GET /tables
 * GET /tables/:id 
 * PUT /tables/:id
 * DELETE /tables/:id
 
-## Gestion des Utilisateurs (Admins et Clients)
+## Gestion des utilisateurs (Admins et Clients)
 ### Clients (Avec compte)
 * POST /clients
 * GET /clients/:id
