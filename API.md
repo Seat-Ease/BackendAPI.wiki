@@ -40,3 +40,10 @@
 * [GET /employes/:id](https://github.com/Seat-Ease/BackendAPI/wiki/API:-Gestion-des-utilisateurs#GET/employes/:id)
 * [PUT /employes/:id](https://github.com/Seat-Ease/BackendAPI/wiki/API:-Gestion-des-utilisateurs#PUT/employes/:id)
 * [DELETE /employes/:id](https://github.com/Seat-Ease/BackendAPI/wiki/API:-Gestion-des-utilisateurs#DELETE/employes/:id)
+
+### [Gestion des comptes](https://github.com/Seat-Ease/BackendAPI/wiki/API:-Gestion-des-comptes)
+* [POST /restaurants](https://github.com/Seat-Ease/BackendAPI/wiki/API:-Gestion-des-comptes#POST/restaurants)
+* [GET /restaurants](https://github.com/Seat-Ease/BackendAPI/wiki/API:-Gestion-des-comptes#GET/restaurants)
+* [GET /restaurants/:id](https://github.com/Seat-Ease/BackendAPI/wiki/API:-Gestion-des-comptes#GET/restaurants/:id)
+* [PUT /restaurants/:id](https://github.com/Seat-Ease/BackendAPI/wiki/API:-Gestion-des-comptes#PUT/restaurants/:id)
+* [DELETE /restaurants/:id](https://github.com/Seat-Ease/BackendAPI/wiki/API:-Gestion-des-comptes#DELETE/restaurants/:id)
