@@ -1,1 +1,5 @@
-Gestion des tables (Admins - Restaurant)
+### [POST /tables](https://github.com/Seat-Ease/BackendAPI/wiki/API:-Gestion-des-tables-(Admins-%E2%80%90-Restaurant)#POST/tables)
+### [GET /tables](https://github.com/Seat-Ease/BackendAPI/wiki/API:-Gestion-des-tables-(Admins-%E2%80%90-Restaurant)#GET/tables)
+### [GET /tables/:id](https://github.com/Seat-Ease/BackendAPI/wiki/API:-Gestion-des-tables-(Admins-%E2%80%90-Restaurant)#GET/tables/:id)
+### [PUT /tables/:id](https://github.com/Seat-Ease/BackendAPI/wiki/API:-Gestion-des-tables-(Admins-%E2%80%90-Restaurant)#PUT/tables/:id)
+### [DELETE /tables/:id](https://github.com/Seat-Ease/BackendAPI/wiki/API:-Gestion-des-tables-(Admins-%E2%80%90-Restaurant)#DELETE/tables/:id)
