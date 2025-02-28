@@ -3,7 +3,7 @@
 * [GET /disponibilites](https://github.com/Seat-Ease/BackendAPI/wiki/API-:-Gestion-des-disponibilités#get-disponibilites)
 * [GET /disponibilites/:id](https://github.com/Seat-Ease/BackendAPI/wiki/API-:-Gestion-des-disponibilités#get-disponibilitesid)
 * [PUT /disponibilites/:id](https://github.com/Seat-Ease/BackendAPI/wiki/API-:-Gestion-des-disponibilités#put-disponibilitesid)
-
+* [DELETE /disponibilites/:id](https://github.com/Seat-Ease/BackendAPI/wiki/API-:-Gestion-des-disponibilités#delete-disponibilitesid)
 
 ## [Gestion des reservations](https://github.com/Seat-Ease/BackendAPI/wiki/API:-Gestion-des-réservations)
 * [POST /reservations](https://github.com/Seat-Ease/BackendAPI/wiki/API:-Gestion-des-réservations#post-reservations)
