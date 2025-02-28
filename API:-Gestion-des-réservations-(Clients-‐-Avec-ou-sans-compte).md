@@ -1,1 +1,6 @@
-Gestion des réservations (Clients - Avec ou sans compte)
+### [POST /reservations](https://github.com/Seat-Ease/BackendAPI/wiki/API:-Gestion-des-réservations-(Clients-%E2%80%90-Avec-ou-sans-compte)#POST/reservations)
+### [POST /reservations/guest](https://github.com/Seat-Ease/BackendAPI/wiki/API:-Gestion-des-réservations-(Clients-%E2%80%90-Avec-ou-sans-compte)#POST/reservations/guest)
+### [GET /reservations](https://github.com/Seat-Ease/BackendAPI/wiki/API:-Gestion-des-réservations-(Clients-%E2%80%90-Avec-ou-sans-compte)#GET/reservations)
+### [GET /reservations/:id](https://github.com/Seat-Ease/BackendAPI/wiki/API:-Gestion-des-réservations-(Clients-%E2%80%90-Avec-ou-sans-compte)#GET/reservations/:id)
+### [PUT /reservations/:id](https://github.com/Seat-Ease/BackendAPI/wiki/API:-Gestion-des-réservations-(Clients-%E2%80%90-Avec-ou-sans-compte)#PUT/reservations/:id)
+### [DELETE /reservations/:ID](https://github.com/Seat-Ease/BackendAPI/wiki/API:-Gestion-des-réservations-(Clients-%E2%80%90-Avec-ou-sans-compte)#DELETE/reservations/:id)
