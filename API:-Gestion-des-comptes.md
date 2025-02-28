@@ -1,0 +1,5 @@
+### [POST /restaurants]()
+### [GET /restaurants]()
+### [GET /restaurants/:id]()
+### [PUT /restaurants/:id]()
+### [DELETE /restaurants/:id]()
