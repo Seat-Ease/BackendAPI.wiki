@@ -3,4 +3,4 @@
 ### [GET /reservations](https://github.com/Seat-Ease/BackendAPI/wiki/API:-Gestion-des-réservations#GET/reservations)
 ### [GET /reservations/:id](https://github.com/Seat-Ease/BackendAPI/wiki/API:-Gestion-des-réservations#GET/reservations/:id)
 ### [PUT /reservations/:id](https://github.com/Seat-Ease/BackendAPI/wiki/API:-Gestion-des-réservations#PUT/reservations/:id)
-### [DELETE /reservations/:ID](https://github.com/Seat-Ease/BackendAPI/wiki/API:-Gestion-des-réservations#DELETE/reservations/:id)
+### [DELETE /reservations/:id](https://github.com/Seat-Ease/BackendAPI/wiki/API:-Gestion-des-réservations#DELETE/reservations/:id)
