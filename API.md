@@ -14,11 +14,11 @@
 * [DELETE /reservations/:ID](https://github.com/Seat-Ease/BackendAPI/wiki/API:-Gestion-des-réservations-(Clients-%E2%80%90-Avec-ou-sans-compte)#DELETE/reservations/:id)
 
 ## [Gestion des tables (Admins - Restaurant)](https://github.com/Seat-Ease/BackendAPI/wiki/API:-Gestion-des-tables-(Admins-%E2%80%90-Restaurant))
-* POST /tables
-* GET /tables
-* GET /tables/:id 
-* PUT /tables/:id
-* DELETE /tables/:id
+* [POST /tables](https://github.com/Seat-Ease/BackendAPI/wiki/API:-Gestion-des-tables-(Admins-%E2%80%90-Restaurant)#POST/tables)
+* [GET /tables](https://github.com/Seat-Ease/BackendAPI/wiki/API:-Gestion-des-tables-(Admins-%E2%80%90-Restaurant)#GET/tables)
+* [GET /tables/:id](https://github.com/Seat-Ease/BackendAPI/wiki/API:-Gestion-des-tables-(Admins-%E2%80%90-Restaurant)#GET/tables/:id)
+* [PUT /tables/:id](https://github.com/Seat-Ease/BackendAPI/wiki/API:-Gestion-des-tables-(Admins-%E2%80%90-Restaurant)#PUT/tables/:id)
+* [DELETE /tables/:id](https://github.com/Seat-Ease/BackendAPI/wiki/API:-Gestion-des-tables-(Admins-%E2%80%90-Restaurant)#DELETE/tables/:id)
 
 ## [Gestion des utilisateurs (Admins et Clients)](https://github.com/Seat-Ease/BackendAPI/wiki/API:-Gestion-des-utilisateurs-(Admins-et-Clients))
 ### Clients (Avec compte)
